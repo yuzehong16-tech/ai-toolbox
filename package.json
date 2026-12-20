@@ -1,0 +1,14 @@
+{
+  "name": "ai-toolbox",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first AI cost calculator, subscription tracker and error reference.",
+  "scripts": {
+    "start": "node scripts/serve.cjs",
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
